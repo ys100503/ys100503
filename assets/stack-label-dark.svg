@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="44" viewBox="0 0 79 44">
+<style>
+.label{fill:#8df1cc}.punct{fill:#afc0d1}.value{fill:#eff4ff}.prompt{fill:#ffbfd8}.link{fill:#79b8ff}.pd{fill:#c7ccff}.mysql{fill:#7ccbef}
+</style>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16"><text x="6" y="27" class="label" font-weight="bold">stack</text><text x="68" y="27" class="punct">:</text></g>
+</svg>

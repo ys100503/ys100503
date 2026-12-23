@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="44" viewBox="0 0 79 44">
+<style>
+.label{fill:#087b65}.punct{fill:#68758a}.value{fill:#313a51}.prompt{fill:#bf4168}.link{fill:#0969da}
+@media(prefers-color-scheme:dark){.label{fill:#8df1cc}.punct{fill:#afc0d1}.value{fill:#eff4ff}.prompt{fill:#ffbfd8}.link{fill:#79b8ff}.pd{fill:#c7ccff}.mysql{fill:#7ccbef}}
+</style>
+
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="125" viewBox="0 0 320 125">
+<style>
+.label{fill:#8df1cc}.punct{fill:#afc0d1}.value{fill:#eff4ff}.prompt{fill:#ffbfd8}.link{fill:#79b8ff}.pd{fill:#c7ccff}.mysql{fill:#7ccbef}
+</style>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16">
+<text x="6" y="24" font-weight="bold" class="prompt">~</text><path d="m25 14 5 5-5 5" class="label" style="fill:none;stroke:currentColor;color:#41bf95" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/><text x="43" y="24" font-weight="bold" class="value">fastfetch</text>
+<text x="6" y="60" class="label" font-weight="bold">focus</text><text x="68" y="60" class="punct">:</text><text x="84" y="60" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="500" class="value">AI &amp; Backend</text>
+<text x="6" y="89" class="label" font-weight="bold">school</text><text x="68" y="89" class="punct">:</text><text x="84" y="89" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="500" class="value">GBSW26</text>
+<text x="6" y="118" class="label" font-weight="bold">stack</text><text x="68" y="118" class="punct">:</text></g>
+</svg>

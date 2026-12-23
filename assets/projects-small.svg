@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="51" viewBox="0 0 320 51">
+<style>
+.label{fill:#087b65}.punct{fill:#68758a}.value{fill:#313a51}.prompt{fill:#bf4168}.link{fill:#0969da}
+</style>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16" font-weight="bold">
+<text x="6" y="27" class="prompt">~</text>
+<path d="m25 17 5 5-5 5" fill="none" stroke="#41bf95" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"/>
+<text x="43" y="27" class="value">ls</text>
+<text x="72" y="27" class="link" textLength="87" lengthAdjust="spacingAndGlyphs">projects/</text>
+<path class="link" d="M166 17h10v10h-1.8v-7l-8 8-1.2-1.2 8-8h-7z"/>
+</g>
+</svg>
