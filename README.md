@@ -1,4 +1,4 @@
-<h2 align="center">Yesung Jeon</h2>
+<h2 align="center">Hi, I’m Yesung Jeon! 👋</h2>
 
 <p align="center">
   I’m interested in <strong>AI and backend development</strong>.
