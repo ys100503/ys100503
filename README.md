@@ -1,7 +1,7 @@
 <h2 align="center">Yesung Jeon</h2>
 
 <p align="center">
-  I’m studying <strong>AI and backend development</strong>.
+  I’m interested in <strong>AI and backend development</strong>.
 </p>
 
 <p align="center">
